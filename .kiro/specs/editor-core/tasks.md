@@ -56,27 +56,27 @@
   - Mirrored webcam with the hand skeleton drawn (use the MediaPipe hand connections).
   - _Requirements: 2.1_
 
-- [ ] 9. Build the gesture state machine
+- [x] 9. Build the gesture state machine
 - [x] 9.1 Implement `vision/gestureMachine.ts`
   - Modes, gesture→command table, dwell, flicker debounce, cooldown, score threshold, two-hand priority, two-stage `ILoveYou` hold, progress output.
   - _Requirements: 3.1, 3.2, 3.3, 3.4, 11.1_
-- [~] 9.2 Write unit tests with synthetic HandFrame sequences
+- [x] 9.2 Write unit tests with synthetic HandFrame sequences
   - Fires once after dwell; flicker doesn't reset; label change cancels; no repeat without release; low score ignored; both fists → rippleDelete not dropSelected.
   - _Requirements: 3.1, 3.2, 3.3, 3.4_
-- [~] 9.3 Build the HUD and help overlay
+- [x] 9.3 Build the HUD and help overlay
   - Mode badge, gesture name, progress ring (colour change for the two-stage hold), hint text, cheat sheet overlay.
   - _Requirements: 2.2, 2.3, 3.5_
 
-- [~] 10. Implement the scrub controller
+- [x] 10. Implement the scrub controller
   - Enter on `Pointing_Up`, relative fingertip mapping with EMA, throttled preview seek, exit after 250 ms without pointing.
   - _Requirements: 6.1, 6.2, 6.3, 6.4, 6.5_
 
-- [~] 11. Checkpoint: the whole editor works with gestures only
+- [x] 11. Checkpoint: the whole editor works with gestures only
   - Run all tests. Manually go through every gesture in `tests/MANUAL.md` in normal and dim lighting; tune dwell and threshold defaults.
 
-- [~] 12. Implement export
+- [x] 12. Implement export
   - `export/exporter.ts`: real-time render, canvas stream + audio destination, MediaRecorder with MIME type fallbacks, progress UI, editing locked, download.
   - _Requirements: 11.1, 11.2, 11.3, 11.4_
 
-- [~] 13. Final checkpoint
+- [x] 13. Final checkpoint
   - Export an edit with 2 clips and a split; confirm audio and video are in sync in the downloaded file.

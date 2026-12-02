@@ -26,6 +26,16 @@
         flex-direction: column; align-items: center; justify-content: center; gap: 16px; text-align: center; z-index: 10; }
       #start-overlay[hidden] { display: none; }
       #start-btn { font-size: 1.25rem; padding: 12px 32px; }
+      #hud-mode { background: var(--accent); color: #001018; border-radius: 4px; padding: 2px 10px; font-weight: 600; }
+      #hud-ring { width: 22px; height: 22px; border-radius: 50%; background: conic-gradient(#4cc2ff 0deg, #3a3f49 0deg);
+        -webkit-mask: radial-gradient(circle, transparent 6px, #000 7px); mask: radial-gradient(circle, transparent 6px, #000 7px); }
+      #hud-hint { opacity: .7; }
+      #help-overlay { position: fixed; inset: 0; background: rgba(0,0,0,.75); display: flex;
+        align-items: center; justify-content: center; z-index: 9; }
+      #help-overlay[hidden] { display: none; }
+      .help-card { background: var(--panel); border-radius: 8px; padding: 20px 28px; max-width: 640px; }
+      .help-card table { border-collapse: collapse; width: 100%; }
+      .help-card th, .help-card td { text-align: left; padding: 4px 12px 4px 0; }
       #banner { color: #ff8a80; min-height: 1.2em; }
     </style>
   </head>
@@ -55,8 +65,12 @@
     <section id="hud" aria-label="HUD">
       <span id="hud-mode">Edit</span>
       <span id="hud-gesture">–</span>
+      <span id="hud-ring" aria-hidden="true"></span>
       <span id="hud-hint"></span>
+      <button id="export-btn" type="button" style="margin-left:auto" title="Export (E, or hold ILoveYou 1.5s)">Export</button>
     </section>
+
+    <div id="help-overlay" role="dialog" aria-label="Gesture cheat sheet" hidden></div>
 
     <section id="timeline" aria-label="Timeline"></section>
 
