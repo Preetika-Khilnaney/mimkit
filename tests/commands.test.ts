@@ -30,6 +30,7 @@ describe("keyToCommand", () => {
     expect(keyToCommand({ key: "Tab" })?.name).toBe("nextBinItem");
     expect(keyToCommand({ key: "s" })?.name).toBe("split");
     expect(keyToCommand({ key: "Delete" })?.name).toBe("rippleDelete");
+    expect(keyToCommand({ key: "Backspace" })?.name).toBe("rippleDelete");
     expect(keyToCommand({ key: "e" })?.name).toBe("export");
     expect(keyToCommand({ key: "?", shiftKey: true })?.name).toBe("toggleHelp");
   });

@@ -72,6 +72,7 @@ export function keyToCommand(e: KeyLike): KeyBinding | null {
     case "Tab":
       return { name: "nextBinItem" };
     case "Delete":
+    case "Backspace":
       return { name: "rippleDelete" };
     case "?":
       return { name: "toggleHelp" };
