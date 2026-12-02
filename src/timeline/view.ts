@@ -2,6 +2,13 @@ import { dispatch, register } from "../app/commands";
 import { store as defaultStore, type Store } from "../app/store";
 import { registry, showHint } from "../playback/engine";
 import {
+  AUDIO_CLIP_BG,
+  AUDIO_WAVE_COLOR,
+  TAKE_CLIP_BG,
+  TAKE_WAVE_COLOR,
+  isTakeLabel,
+} from "../theremin/takeStyle";
+import {
   MIN_SPLIT_MARGIN,
   clipEnd,
   duration,
@@ -121,13 +128,19 @@ function el<K extends keyof HTMLElementTagNameMap>(
   return e;
 }
 
-function drawWaveform(canvas: HTMLCanvasElement, peaks: Float32Array, from: number, to: number): void {
+function drawWaveform(
+  canvas: HTMLCanvasElement,
+  peaks: Float32Array,
+  from: number,
+  to: number,
+  color = AUDIO_WAVE_COLOR,
+): void {
   const g = canvas.getContext("2d");
   if (!g) return;
   const w = canvas.width;
   const h = canvas.height;
   g.clearRect(0, 0, w, h);
-  g.fillStyle = "#7be0a4";
+  g.fillStyle = color;
   const i0 = Math.floor(from * PEAKS_PER_SEC);
   const i1 = Math.min(peaks.length, Math.ceil(to * PEAKS_PER_SEC));
   const n = Math.max(1, i1 - i0);
@@ -262,13 +275,14 @@ export function createTimelineView(root: HTMLElement, store: Store = defaultStor
     // Audio clips with waveforms
     for (const c of project.audioTrack) {
       const w = Math.max(1, Math.round(timeToX(c.outPoint - c.inPoint)));
-      const box = clipBox(timeToX(c.start), w, 1, "#1f3a2c");
-      box.className = "clip clip-audio";
+      const isTake = isTakeLabel(c.label);
+      const box = clipBox(timeToX(c.start), w, 1, isTake ? TAKE_CLIP_BG : AUDIO_CLIP_BG);
+      box.className = isTake ? "clip clip-audio clip-take" : "clip clip-audio";
       const canvas = el("canvas", "position:absolute;inset:0;width:100%;height:100%;");
       canvas.width = Math.min(w, 8192);
       canvas.height = TRACK_H - 8;
       const peaks = peaksFor(c.bufferId);
-      if (peaks) drawWaveform(canvas, peaks, c.inPoint, c.outPoint);
+      if (peaks) drawWaveform(canvas, peaks, c.inPoint, c.outPoint, isTake ? TAKE_WAVE_COLOR : AUDIO_WAVE_COLOR);
       box.append(canvas);
       const label = el(
         "span",

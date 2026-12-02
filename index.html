@@ -36,6 +36,14 @@
       .help-card { background: var(--panel); border-radius: 8px; padding: 20px 28px; max-width: 640px; }
       .help-card table { border-collapse: collapse; width: 100%; }
       .help-card th, .help-card td { text-align: left; padding: 4px 12px 4px 0; }
+      #theremin-panel { display: none; flex-direction: column; gap: 6px; width: 140px; align-self: stretch;
+        padding: 8px; background: var(--panel); }
+      #theremin-note { font-size: 2rem; font-weight: 700; text-align: center; color: #ff6ad5; min-height: 1.2em; }
+      #rec-badge { color: #fff; border-radius: 4px; padding: 2px 10px; font-weight: 600; font-variant-numeric: tabular-nums; }
+      #theremin-settings { position: absolute; right: 12px; bottom: 56px; width: 300px; background: var(--panel);
+        border: 1px solid #3a3f49; border-radius: 8px; padding: 12px 16px; z-index: 8; box-shadow: 0 4px 16px rgba(0,0,0,.5); }
+      #theremin-settings[hidden] { display: none; }
+      #theremin-settings-btn:disabled { opacity: .5; cursor: default; }
       #banner { color: #ff8a80; min-height: 1.2em; }
     </style>
   </head>
@@ -49,6 +57,7 @@
 
     <section id="preview" aria-label="Preview">
       <canvas id="preview-canvas" width="1280" height="720"></canvas>
+      <div id="theremin-panel" aria-label="Theremin pitch guide"></div>
     </section>
 
     <div id="side">
@@ -67,10 +76,14 @@
       <span id="hud-gesture">–</span>
       <span id="hud-ring" aria-hidden="true"></span>
       <span id="hud-hint"></span>
-      <button id="export-btn" type="button" style="margin-left:auto" title="Export (E, or hold ILoveYou 1.5s)">Export</button>
+      <span id="rec-badge" style="display:none" aria-live="polite"></span>
+      <button id="theremin-settings-btn" type="button" style="margin-left:auto" title="Theremin settings">♪ Settings</button>
+      <button id="export-btn" type="button" title="Export (E, or hold ILoveYou 1.5s)">Export</button>
     </section>
 
     <div id="help-overlay" role="dialog" aria-label="Gesture cheat sheet" hidden></div>
+
+    <div id="theremin-settings" role="dialog" aria-label="Theremin settings" hidden></div>
 
     <section id="timeline" aria-label="Timeline"></section>
 

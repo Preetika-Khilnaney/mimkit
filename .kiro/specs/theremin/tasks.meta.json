@@ -1,0 +1,172 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Write `theremin/mapping.ts`": [
+      {
+        "executionId": "b1c8b4a5-169f-4457-b7b9-0bf98c24cec9",
+        "chatSessionId": "sess_e40c315f-1d58-4077-86a2-5c5c5c4c62b5",
+        "timestamp": 1796224835348
+      },
+      {
+        "executionId": "b1c8b4a5-169f-4457-b7b9-0bf98c24cec9",
+        "chatSessionId": "sess_e40c315f-1d58-4077-86a2-5c5c5c4c62b5",
+        "timestamp": 1796224840463
+      },
+      {
+        "executionId": "b1c8b4a5-169f-4457-b7b9-0bf98c24cec9",
+        "chatSessionId": "sess_e40c315f-1d58-4077-86a2-5c5c5c4c62b5",
+        "timestamp": 1796225040514
+      }
+    ],
+    "1.2 Write unit tests for mapping": [
+      {
+        "executionId": "b1c8b4a5-169f-4457-b7b9-0bf98c24cec9",
+        "chatSessionId": "sess_e40c315f-1d58-4077-86a2-5c5c5c4c62b5",
+        "timestamp": 1796224835389
+      },
+      {
+        "executionId": "b1c8b4a5-169f-4457-b7b9-0bf98c24cec9",
+        "chatSessionId": "sess_e40c315f-1d58-4077-86a2-5c5c5c4c62b5",
+        "timestamp": 1796225043646
+      },
+      {
+        "executionId": "b1c8b4a5-169f-4457-b7b9-0bf98c24cec9",
+        "chatSessionId": "sess_e40c315f-1d58-4077-86a2-5c5c5c4c62b5",
+        "timestamp": 1796225080622
+      }
+    ],
+    "2. Build the synth graph": [
+      {
+        "executionId": "b1c8b4a5-169f-4457-b7b9-0bf98c24cec9",
+        "chatSessionId": "sess_e40c315f-1d58-4077-86a2-5c5c5c4c62b5",
+        "timestamp": 1796224835415
+      },
+      {
+        "executionId": "b1c8b4a5-169f-4457-b7b9-0bf98c24cec9",
+        "chatSessionId": "sess_e40c315f-1d58-4077-86a2-5c5c5c4c62b5",
+        "timestamp": 1796225083210
+      },
+      {
+        "executionId": "b1c8b4a5-169f-4457-b7b9-0bf98c24cec9",
+        "chatSessionId": "sess_e40c315f-1d58-4077-86a2-5c5c5c4c62b5",
+        "timestamp": 1796225149889
+      }
+    ],
+    "3. Checkpoint: playable instrument": [
+      {
+        "executionId": "b1c8b4a5-169f-4457-b7b9-0bf98c24cec9",
+        "chatSessionId": "sess_e40c315f-1d58-4077-86a2-5c5c5c4c62b5",
+        "timestamp": 1796224835438
+      },
+      {
+        "executionId": "b1c8b4a5-169f-4457-b7b9-0bf98c24cec9",
+        "chatSessionId": "sess_e40c315f-1d58-4077-86a2-5c5c5c4c62b5",
+        "timestamp": 1796225152762
+      },
+      {
+        "executionId": "b1c8b4a5-169f-4457-b7b9-0bf98c24cec9",
+        "chatSessionId": "sess_e40c315f-1d58-4077-86a2-5c5c5c4c62b5",
+        "timestamp": 1796225750809
+      }
+    ],
+    "4. Implement the theremin mode controller": [
+      {
+        "executionId": "b1c8b4a5-169f-4457-b7b9-0bf98c24cec9",
+        "chatSessionId": "sess_e40c315f-1d58-4077-86a2-5c5c5c4c62b5",
+        "timestamp": 1796224835459
+      },
+      {
+        "executionId": "b1c8b4a5-169f-4457-b7b9-0bf98c24cec9",
+        "chatSessionId": "sess_e40c315f-1d58-4077-86a2-5c5c5c4c62b5",
+        "timestamp": 1796225753519
+      },
+      {
+        "executionId": "b1c8b4a5-169f-4457-b7b9-0bf98c24cec9",
+        "chatSessionId": "sess_e40c315f-1d58-4077-86a2-5c5c5c4c62b5",
+        "timestamp": 1796226926129
+      }
+    ],
+    "5.1 Write `theremin/recorder.ts`": [
+      {
+        "executionId": "b1c8b4a5-169f-4457-b7b9-0bf98c24cec9",
+        "chatSessionId": "sess_e40c315f-1d58-4077-86a2-5c5c5c4c62b5",
+        "timestamp": 1796224835478
+      },
+      {
+        "executionId": "b1c8b4a5-169f-4457-b7b9-0bf98c24cec9",
+        "chatSessionId": "sess_e40c315f-1d58-4077-86a2-5c5c5c4c62b5",
+        "timestamp": 1796226928750
+      },
+      {
+        "executionId": "b1c8b4a5-169f-4457-b7b9-0bf98c24cec9",
+        "chatSessionId": "sess_e40c315f-1d58-4077-86a2-5c5c5c4c62b5",
+        "timestamp": 1796227044461
+      }
+    ],
+    "5.2 Write unit tests for the recorder's pure logic": [
+      {
+        "executionId": "b1c8b4a5-169f-4457-b7b9-0bf98c24cec9",
+        "chatSessionId": "sess_e40c315f-1d58-4077-86a2-5c5c5c4c62b5",
+        "timestamp": 1796224835497
+      },
+      {
+        "executionId": "b1c8b4a5-169f-4457-b7b9-0bf98c24cec9",
+        "chatSessionId": "sess_e40c315f-1d58-4077-86a2-5c5c5c4c62b5",
+        "timestamp": 1796227047113
+      },
+      {
+        "executionId": "b1c8b4a5-169f-4457-b7b9-0bf98c24cec9",
+        "chatSessionId": "sess_e40c315f-1d58-4077-86a2-5c5c5c4c62b5",
+        "timestamp": 1796227089102
+      }
+    ],
+    "6. Build the theremin UI": [
+      {
+        "executionId": "b1c8b4a5-169f-4457-b7b9-0bf98c24cec9",
+        "chatSessionId": "sess_e40c315f-1d58-4077-86a2-5c5c5c4c62b5",
+        "timestamp": 1796224835523
+      },
+      {
+        "executionId": "b1c8b4a5-169f-4457-b7b9-0bf98c24cec9",
+        "chatSessionId": "sess_e40c315f-1d58-4077-86a2-5c5c5c4c62b5",
+        "timestamp": 1796227091991
+      },
+      {
+        "executionId": "b1c8b4a5-169f-4457-b7b9-0bf98c24cec9",
+        "chatSessionId": "sess_e40c315f-1d58-4077-86a2-5c5c5c4c62b5",
+        "timestamp": 1796227209625
+      }
+    ],
+    "7. Final checkpoint": [
+      {
+        "executionId": "b1c8b4a5-169f-4457-b7b9-0bf98c24cec9",
+        "chatSessionId": "sess_e40c315f-1d58-4077-86a2-5c5c5c4c62b5",
+        "timestamp": 1796224835547
+      },
+      {
+        "executionId": "b1c8b4a5-169f-4457-b7b9-0bf98c24cec9",
+        "chatSessionId": "sess_e40c315f-1d58-4077-86a2-5c5c5c4c62b5",
+        "timestamp": 1796227213890
+      },
+      {
+        "executionId": "b1c8b4a5-169f-4457-b7b9-0bf98c24cec9",
+        "chatSessionId": "sess_e40c315f-1d58-4077-86a2-5c5c5c4c62b5",
+        "timestamp": 1796227334221
+      }
+    ],
+    "1. Implement the mapping module": [
+      {
+        "executionId": "b1c8b4a5-169f-4457-b7b9-0bf98c24cec9",
+        "chatSessionId": "sess_e40c315f-1d58-4077-86a2-5c5c5c4c62b5",
+        "timestamp": 1796225080647
+      }
+    ],
+    "5. Implement the take recorder": [
+      {
+        "executionId": "b1c8b4a5-169f-4457-b7b9-0bf98c24cec9",
+        "chatSessionId": "sess_e40c315f-1d58-4077-86a2-5c5c5c4c62b5",
+        "timestamp": 1796227089156
+      }
+    ]
+  }
+}

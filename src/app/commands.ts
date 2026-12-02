@@ -24,8 +24,16 @@ export function register(name: string, handler: CommandHandler): () => void {
   };
 }
 
-/** Run a command. Returns false if no handler is registered. */
+let gate: ((name: string) => boolean) | null = null;
+
+/** Install a predicate that can veto commands (e.g. Edit commands while Theremin mode is active). */
+export function setCommandGate(fn: ((name: string) => boolean) | null): void {
+  gate = fn;
+}
+
+/** Run a command. Returns false if no handler is registered or the gate vetoes it. */
 export function dispatch(name: string, arg?: number): boolean {
+  if (gate && !gate(name)) return false;
   const handler = handlers.get(name);
   if (!handler) return false;
   handler(arg);
@@ -35,6 +43,7 @@ export function dispatch(name: string, arg?: number): boolean {
 /** Remove all handlers (used by tests). */
 export function clearCommands(): void {
   handlers.clear();
+  gate = null;
 }
 
 // ---- Keyboard map (Requirement 12) ----

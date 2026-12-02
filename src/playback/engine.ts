@@ -85,6 +85,8 @@ export type Engine = {
   /** Move the playhead (clamped to the timeline) and update the preview. */
   seek(time: number): void;
   masterGain: GainNode;
+  /** Gain applied to the video elements' own audio only (clips bypass it). Used to duck during takes. */
+  videoGain: GainNode;
   audioContext: AudioContext;
   dispose(): void;
 };
@@ -98,6 +100,8 @@ export function createEngine(opts: EngineOptions): Engine {
   const audioContext = opts.audioContext ?? new AudioContext();
   const masterGain = audioContext.createGain();
   masterGain.connect(audioContext.destination);
+  const videoGain = audioContext.createGain();
+  videoGain.connect(masterGain);
 
   const videos = new Map<string, HTMLVideoElement>();
   let playing = false;
@@ -125,7 +129,7 @@ export function createEngine(opts: EngineOptions): Engine {
     v.style.display = "none";
     document.body.append(v);
     // createMediaElementSource may only be called once per element.
-    audioContext.createMediaElementSource(v).connect(masterGain);
+    audioContext.createMediaElementSource(v).connect(videoGain);
     v.addEventListener("seeked", () => {
       if (!playing) renderFrame(store.getState().playhead);
     });
@@ -350,6 +354,7 @@ export function createEngine(opts: EngineOptions): Engine {
     isPlaying: () => playing,
     seek,
     masterGain,
+    videoGain,
     audioContext,
     dispose() {
       pause();

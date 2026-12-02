@@ -6,7 +6,7 @@ import type { HandFrame } from "./types";
 export type Mode = "edit" | "scrub" | "theremin" | "airtext" | "exporting";
 
 /** Commands the machine can emit. `enterScrub` switches to the continuous scrub mode. */
-export type GestureCommand = CommandName | "enterScrub";
+export type GestureCommand = CommandName | "enterScrub" | "stopTheremin";
 
 export type GestureOptions = {
   /** Minimum recognition score; hands below it are ignored. Default 0.6. */
@@ -69,13 +69,19 @@ function editRules(dwell: number): Record<string, Rule> {
   };
 }
 
+/** In Theremin mode the only gesture is both fists, which stops (or cancels) the take. */
+function thereminRules(): Record<string, Rule> {
+  return { "Closed_Fist:2": { command: "stopTheremin", dwell: BOTH_DWELL } };
+}
+
 type Pending = { key: string | null; since: number; lastSeen: number };
 
 export function createGestureMachine(opts: GestureOptions = {}): GestureMachine {
   const threshold = opts.scoreThreshold ?? 0.6;
   const flickerMs = opts.flickerMs ?? 100;
   const noHandsResetMs = opts.noHandsResetMs ?? 200;
-  const rules = editRules(opts.dwellMs ?? 400);
+  const editSet = editRules(opts.dwellMs ?? 400);
+  const thereminSet = thereminRules();
 
   let mode: Mode = "edit";
   let pending: Pending | null = null;
@@ -84,7 +90,10 @@ export function createGestureMachine(opts: GestureOptions = {}): GestureMachine 
   let noHandsSince: number | null = null;
 
   function ruleFor(key: string | null): Rule | undefined {
-    return mode === "edit" && key ? rules[key] : undefined;
+    if (!key) return undefined;
+    if (mode === "edit") return editSet[key];
+    if (mode === "theremin") return thereminSet[key];
+    return undefined;
   }
 
   function observedKey(frame: HandFrame): string | null {
