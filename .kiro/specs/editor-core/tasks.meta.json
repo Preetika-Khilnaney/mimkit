@@ -12,6 +12,266 @@
         "chatSessionId": "sess_2bdd56b3-8725-4199-9d77-26925fb6c8a5",
         "timestamp": 1796210133620
       }
+    ],
+    "2.1 Implement `timeline/model.ts`": [
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796222882852
+      },
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796222888704
+      },
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796222927521
+      }
+    ],
+    "2.2 Write unit tests for the timeline model": [
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796222882887
+      },
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796222932624
+      },
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796222964353
+      }
+    ],
+    "2.3 Implement `app/store.ts` with undo/redo and subscriptions, plus tests": [
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796222882907
+      },
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796222967264
+      },
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796223008305
+      }
+    ],
+    "3. Implement the command bus and keyboard shortcuts": [
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796222882931
+      },
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796223011091
+      },
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796223086398
+      }
+    ],
+    "4. Build the media bin": [
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796222882967
+      },
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796223089306
+      },
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796223134021
+      }
+    ],
+    "5. Build the playback engine and preview": [
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796222882989
+      },
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796223136862
+      },
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796223245408
+      }
+    ],
+    "6. Build the timeline view": [
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796222883011
+      },
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796223248898
+      },
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796223350844
+      }
+    ],
+    "7. Checkpoint: the whole editor works with the keyboard only": [
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796222883031
+      },
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796223353794
+      },
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796223551392
+      }
+    ],
+    "8.1 Implement `vision/handTracker.ts`": [
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796222883053
+      },
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796223555662
+      },
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796223680042
+      }
+    ],
+    "8.2 Implement `vision/handGeometry.ts` with tests": [
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796222883073
+      },
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796223682890
+      },
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796223739660
+      }
+    ],
+    "8.3 Implement `ui/cameraPreview.ts`": [
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796222883096
+      },
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796223742621
+      },
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796223808041
+      }
+    ],
+    "9.1 Implement `vision/gestureMachine.ts`": [
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796222883115
+      },
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796223811324
+      },
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796223910989
+      }
+    ],
+    "9.2 Write unit tests with synthetic HandFrame sequences": [
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796222883139
+      }
+    ],
+    "9.3 Build the HUD and help overlay": [
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796222883169
+      }
+    ],
+    "10. Implement the scrub controller": [
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796222883189
+      }
+    ],
+    "11. Checkpoint: the whole editor works with gestures only": [
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796222883211
+      }
+    ],
+    "12. Implement export": [
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796222883230
+      }
+    ],
+    "13. Final checkpoint": [
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796222883250
+      }
+    ],
+    "2. Build the timeline model and store": [
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796223008340
+      }
+    ],
+    "8. Add hand tracking": [
+      {
+        "executionId": "7f785598-20a2-406c-82e6-c67c7560b4e4",
+        "chatSessionId": "sess_2830e553-1ed4-49e5-ac68-19f363e5bdbd",
+        "timestamp": 1796223808076
+      }
     ]
   }
 }
