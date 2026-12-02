@@ -1,0 +1,22 @@
+{
+  "name": "mimkit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Hands-free video editor controlled by webcam gestures",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest --run --passWithNoTests"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "1.2.3"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}

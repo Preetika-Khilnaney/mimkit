@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MimKit</title>
+    <style>
+      :root { --bg: #14161a; --panel: #1d2026; --text: #e8eaed; --accent: #4cc2ff; }
+      * { box-sizing: border-box; }
+      body { margin: 0; height: 100vh; background: var(--bg); color: var(--text);
+        font-family: system-ui, sans-serif; display: grid;
+        grid-template-columns: 1fr 280px; grid-template-rows: 1fr auto 220px; gap: 8px; padding: 8px; }
+      section { background: var(--panel); border-radius: 6px; overflow: hidden; position: relative; }
+      #preview { grid-column: 1; grid-row: 1; display: flex; align-items: center; justify-content: center; }
+      #preview canvas { max-width: 100%; max-height: 100%; aspect-ratio: 16 / 9; background: #000; }
+      #side { grid-column: 2; grid-row: 1; display: flex; flex-direction: column; gap: 8px; background: none; }
+      #side > section { flex: 1; padding: 8px; min-height: 0; }
+      #hud { grid-column: 1 / 3; grid-row: 2; padding: 8px 12px; display: flex; gap: 16px; align-items: center; }
+      #timeline { grid-column: 1 / 3; grid-row: 3; }
+      button { background: var(--accent); color: #001018; border: 0; border-radius: 4px;
+        padding: 8px 16px; font: inherit; cursor: pointer; }
+      #start-overlay { position: fixed; inset: 0; background: rgba(0,0,0,.8); display: flex;
+        flex-direction: column; align-items: center; justify-content: center; gap: 16px; text-align: center; z-index: 10; }
+      #start-overlay[hidden] { display: none; }
+      #start-btn { font-size: 1.25rem; padding: 12px 32px; }
+      #banner { color: #ff8a80; min-height: 1.2em; }
+    </style>
+  </head>
+  <body>
+    <div id="start-overlay">
+      <h1>MimKit</h1>
+      <p>Edit video with your hands. MimKit needs access to your camera to track hand gestures.</p>
+      <button id="start-btn" type="button">Start</button>
+      <div id="banner" role="alert"></div>
+    </div>
+
+    <section id="preview" aria-label="Preview">
+      <canvas id="preview-canvas" width="1280" height="720"></canvas>
+    </section>
+
+    <div id="side">
+      <section id="bin" aria-label="Media bin">
+        <button id="add-media" type="button">Add media</button>
+        <div id="bin-items"></div>
+      </section>
+      <section id="camera" aria-label="Camera">
+        <video id="camera-video" autoplay playsinline muted></video>
+        <canvas id="camera-overlay"></canvas>
+      </section>
+    </div>
+
+    <section id="hud" aria-label="HUD">
+      <span id="hud-mode">Edit</span>
+      <span id="hud-gesture">–</span>
+      <span id="hud-hint"></span>
+    </section>
+
+    <section id="timeline" aria-label="Timeline"></section>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
